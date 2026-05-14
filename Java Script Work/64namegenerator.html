@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let rand = Math.random();
+        let first, second, third;
+        // Lets Generate The First Word
+        if (rand < 0.33) {
+            first = "Crazy"
+        }
+        else if (rand < 0.66 && rand >= 0.33) {
+            first = "Amazing"
+        }
+        else {
+            first = "fire"
+        }
+        // Lets Generate The Second Word
+        rand = Math.random();
+        if (rand < 0.33) {
+            second = "Bros"
+        }
+        else if (rand < 0.66 && rand >= 0.33) {
+            second = "Limnited"
+        }
+        else {
+            second = "hub"
+        }
+        // Lets Generate The third Word
+        rand = Math.random();
+        if (rand < 0.33) {
+            third = "Engine"
+        }
+        else if (rand < 0.66 && rand >= 0.33) {
+            third = "Foods"
+        }
+        else {
+            third = "garments"
+        }
+        console.log(`${first} ${second} ${third}`)
+
+    </script>
+
+</body>
+
+</html>
